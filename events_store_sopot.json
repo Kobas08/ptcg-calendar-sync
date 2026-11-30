@@ -1,4 +1,19 @@
 {
+  "18441cd1-0ce6-4a90-9e33-ca6a4bbe67cc": {
+    "first_seen": "2026-11-30",
+    "hash": "b1dfc288e4e4ec7a3c38729699249ba58545c3482450b78d8ec2c5ddc6f9df91",
+    "last_updated": "2026-11-30",
+    "snapshot": {
+      "cost": "30",
+      "date": "2026-12-18",
+      "name": "Grudniowy Challenge w \u015awiecie Kart",
+      "shop": "\u015aWIAT KART KOLEKCJONERSKICH",
+      "status": "",
+      "street_address": "POLITECHNICZNA 7/17, 80-288 GDA\u0143SK, POLAND",
+      "time": "17:00:00",
+      "when": "2026-12-18 17:00:00"
+    }
+  },
   "18ef939c-93c5-41e0-b69b-97788a955460": {
     "first_seen": "2026-11-17",
     "hash": "1b37575e5f2b0ce25b0853e5f7cef53d9f7fd05f2d2ba4d771aa2e5b516709b4",
@@ -177,6 +192,21 @@
       "street_address": "GDY\u0143SKA 1A/POK\u00d3J 3, 83-330 \u017bUKOWO, POLAND",
       "time": "18:00:00",
       "when": "2027-02-17 18:00:00"
+    }
+  },
+  "b10e17e1-55f9-425d-9137-a838c749bac4": {
+    "first_seen": "2026-11-30",
+    "hash": "6976ba5f8821a0836889099073b0ab61df03aec38f233b38cd3223f701655fbc",
+    "last_updated": "2026-11-30",
+    "snapshot": {
+      "cost": "40",
+      "date": "2026-12-28",
+      "name": "Kel TCG Challenge",
+      "shop": "KINGUIN ESPORTS LOUNGE",
+      "status": "",
+      "street_address": "4 JANA KILI\u0143SKIEGO, GDA\u0143SK, POMORSKIE 80-266, PL",
+      "time": "17:30:00",
+      "when": "2026-12-28 17:30:00"
     }
   },
   "b86f67e7-88b8-4baf-b7c1-043e944a0e46": {
