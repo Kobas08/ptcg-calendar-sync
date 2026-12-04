@@ -119,21 +119,6 @@
       "when": "2026-12-13 16:00:00"
     }
   },
-  "6c652e26-ed41-4d16-af7c-bb8c5d5bbb43": {
-    "first_seen": "2026-11-17",
-    "hash": "fc4df7c459b27c6f51d67dde5a4eb4c30f59e36b86d9a52a2644b83bf0542cd2",
-    "last_updated": "2026-11-17",
-    "snapshot": {
-      "cost": "35 z\u0142",
-      "date": "2026-12-03",
-      "name": "Krolm Pokemon League Challenge 3-12-2026",
-      "shop": "KROLM",
-      "status": "",
-      "street_address": "7 STARY RYNEK OLIWSKI, GDA\u0143SK, POMORSKIE 80-326, PL",
-      "time": "17:30:00",
-      "when": "2026-12-03 17:30:00"
-    }
-  },
   "711791e9-1fa3-4b85-97df-f1dbe1e1160f": {
     "first_seen": "2026-12-02",
     "hash": "36181126345abb4f43c3b154fc4f0216f8310cb43f84d9d86a7ac590ed5c2897",
