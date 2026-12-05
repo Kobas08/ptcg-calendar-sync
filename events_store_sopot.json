@@ -74,6 +74,51 @@
       "when": "2026-12-17 17:30:00"
     }
   },
+  "41e60b1f-39fd-4b9a-9555-1a089dba85ba": {
+    "first_seen": "2026-12-05",
+    "hash": "3211b54201fb6b3f05dd258f16eb43885672e80588219ef9beec8f77ad154695",
+    "last_updated": "2026-12-05",
+    "snapshot": {
+      "cost": "45,00 PLN",
+      "date": "2027-01-16",
+      "name": "SideQuest League Challenge January '27",
+      "shop": "SIDEQUEST",
+      "status": "",
+      "street_address": "13B PARTYZANT\u00d3W, GDA\u0143SK, POMORSKIE 80-254, PL",
+      "time": "12:00:00",
+      "when": "2027-01-16 12:00:00"
+    }
+  },
+  "44626532-b783-4e0c-ac18-78ad3b5c2148": {
+    "first_seen": "2026-12-05",
+    "hash": "22f0072a24acd71a111c9c1d43a8929812622b88da422cd4239673c573320168",
+    "last_updated": "2026-12-05",
+    "snapshot": {
+      "cost": "45,00 PLN",
+      "date": "2026-12-19",
+      "name": "SideQuest League Challenge December '26",
+      "shop": "SIDEQUEST",
+      "status": "",
+      "street_address": "13B PARTYZANT\u00d3W, GDA\u0143SK, POMORSKIE 80-254, PL",
+      "time": "12:00:00",
+      "when": "2026-12-19 12:00:00"
+    }
+  },
+  "4c3af667-ddfe-4c0d-ba59-72323bd4d2d3": {
+    "first_seen": "2026-12-05",
+    "hash": "41ccd1abc37fde6c73fd12d31ff8fa6c646f816f8743c334abedc018f8f0acea",
+    "last_updated": "2026-12-05",
+    "snapshot": {
+      "cost": "60,00 PLN",
+      "date": "2027-01-09",
+      "name": "SideQuest League Cup Season 2",
+      "shop": "SIDEQUEST",
+      "status": "",
+      "street_address": "13B PARTYZANT\u00d3W, GDA\u0143SK, POMORSKIE 80-254, PL",
+      "time": "12:00:00",
+      "when": "2027-01-09 12:00:00"
+    }
+  },
   "4c6b98d1-131f-4f56-be42-5aca4b2c4ff9": {
     "first_seen": "2026-11-17",
     "hash": "3045c6497cbb14c6947f1cd78dbacc51474ebc13190615b9069b5cfc5218a844",
