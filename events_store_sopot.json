@@ -344,21 +344,6 @@
       "when": "2026-12-11 18:00:00"
     }
   },
-  "e7b700bf-d5b5-4e5a-969a-4c862a7f8079": {
-    "first_seen": "2026-11-17",
-    "hash": "0435e470387cedf37f0915f62758d286b30d5f57cdd2ece46945e646dde28234",
-    "last_updated": "2026-11-17",
-    "snapshot": {
-      "cost": "Free",
-      "date": "2026-12-05",
-      "name": "Grudniowy Challenge W Basta Center Shop  05.12.2026",
-      "shop": "BASTA CENTER SHOP",
-      "status": "",
-      "street_address": "PA\u0143SKA 7/8, 80-840 GDA\u0143SK, POLAND",
-      "time": "11:30:00",
-      "when": "2026-12-05 11:30:00"
-    }
-  },
   "e900ee91-7d3c-47f3-bb5a-194f870da5ca": {
     "first_seen": "2026-11-17",
     "hash": "b6eea622964bb805a664ef306e12cc3293797470f2d2ac9c1eec2b7757c86f41",
@@ -372,21 +357,6 @@
       "street_address": "KOLEJOWA 2/6, 80-297 BANINO, POLAND",
       "time": "10:00:00",
       "when": "2027-01-16 10:00:00"
-    }
-  },
-  "ef0238c1-fe44-4b4a-b311-c01cdf4e5f8e": {
-    "first_seen": "2026-11-18",
-    "hash": "6b418a750e30f0fedf234b6acf7d8d6e3ab458b7a78485b36fdee6e0a6f88806",
-    "last_updated": "2026-11-26",
-    "snapshot": {
-      "cost": "30 z\u0142",
-      "date": "2026-12-05",
-      "name": "Hej MIstrzu! TCG League 05.12.2026",
-      "shop": "HEJ MISTRZU",
-      "status": "",
-      "street_address": "JANA III SOBIESKIEGO 93, 84-230 RUMIA, POLAND",
-      "time": "11:00:00",
-      "when": "2026-12-05 11:00:00"
     }
   },
   "f976a96c-a0c0-4064-817e-6d4e69d45073": {
