@@ -374,21 +374,6 @@
       "when": "2027-01-06 11:30:00"
     }
   },
-  "f976a96c-a0c0-4064-817e-6d4e69d45073": {
-    "first_seen": "2026-11-17",
-    "hash": "87d1858c36be711fff999d27c5bfacb4c3ac84b17f54b21869fa230f6c3d67b0",
-    "last_updated": "2026-11-17",
-    "snapshot": {
-      "cost": "",
-      "date": "2026-12-08",
-      "name": "Challenge w pika space (grudzie\u0144, sezon 2027)",
-      "shop": "PIKA SPACE",
-      "status": "",
-      "street_address": "KOLEJOWA 2/6, 80-297 BANINO, POLAND",
-      "time": "17:30:00",
-      "when": "2026-12-08 17:30:00"
-    }
-  },
   "ffb8f886-98de-4087-9a66-35c6d204c66c": {
     "first_seen": "2026-11-17",
     "hash": "99857af5bbf145e032cea471bba694049baef2ecd4ff746ed59cc42deeda651a",
