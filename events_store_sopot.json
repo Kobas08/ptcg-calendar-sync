@@ -224,6 +224,21 @@
       "when": "2027-02-17 18:00:00"
     }
   },
+  "a81bc094-7a43-4729-8f52-cc17e236d132": {
+    "first_seen": "2026-12-11",
+    "hash": "e0347214be545fedd58d280edc3f9e76e04da16b16b613e9c85e9a5903ea6bc7",
+    "last_updated": "2026-12-11",
+    "snapshot": {
+      "cost": "",
+      "date": "2027-02-20",
+      "name": "LUTOWY LEAGUE CHALLENGE \u2013 GEM DROP - 20.02.2027",
+      "shop": "GEMDROP",
+      "status": "",
+      "street_address": "JAGIELLO\u0143SKA 13/LOK. U6, 80-371 GDA\u0143SK, POLAND",
+      "time": "12:00:00",
+      "when": "2027-02-20 12:00:00"
+    }
+  },
   "b10e17e1-55f9-425d-9137-a838c749bac4": {
     "first_seen": "2026-11-30",
     "hash": "6976ba5f8821a0836889099073b0ab61df03aec38f233b38cd3223f701655fbc",
