@@ -44,21 +44,6 @@
       "when": "2027-01-24 12:00:00"
     }
   },
-  "1ba29331-d051-4118-8ba1-84385a5587c6": {
-    "first_seen": "2026-11-17",
-    "hash": "a5f9f53e889c89730ddce314703f3af513d6a4bc94f5d300e2117499990fd26f",
-    "last_updated": "2026-11-17",
-    "snapshot": {
-      "cost": "Free",
-      "date": "2026-12-12",
-      "name": "League Cup W Basta Center Shop  12.12.2026",
-      "shop": "BASTA CENTER SHOP",
-      "status": "",
-      "street_address": "PA\u0143SKA 7/8, 80-840 GDA\u0143SK, POLAND",
-      "time": "10:00:00",
-      "when": "2026-12-12 10:00:00"
-    }
-  },
   "33d625fc-79a6-402c-925c-bd9275e5d68c": {
     "first_seen": "2026-11-23",
     "hash": "adef083f086c002e373346edbf081b26764b4a1fe62790fa414abae647eb0de2",
