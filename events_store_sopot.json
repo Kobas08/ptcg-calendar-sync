@@ -44,6 +44,21 @@
       "when": "2027-01-24 12:00:00"
     }
   },
+  "27246964-4e86-4be9-9167-c8e02451cf1b": {
+    "first_seen": "2026-12-15",
+    "hash": "065d38bbf0257ff6cd50c145040ab4ccb438450bfc70dd8b8c315353b4540138",
+    "last_updated": "2026-12-15",
+    "snapshot": {
+      "cost": "60",
+      "date": "2027-01-03",
+      "name": "Kel TCG Cup",
+      "shop": "KINGUIN ESPORTS LOUNGE",
+      "status": "",
+      "street_address": "4 JANA KILI\u0143SKIEGO, GDA\u0143SK, POMORSKIE 80-266, PL",
+      "time": "10:00:00",
+      "when": "2027-01-03 10:00:00"
+    }
+  },
   "33d625fc-79a6-402c-925c-bd9275e5d68c": {
     "first_seen": "2026-11-23",
     "hash": "adef083f086c002e373346edbf081b26764b4a1fe62790fa414abae647eb0de2",
@@ -132,21 +147,6 @@
       "street_address": "KOLEJOWA 2/6, 80-297 BANINO, POLAND",
       "time": "19:30:00",
       "when": "2027-02-16 19:30:00"
-    }
-  },
-  "61904795-33a6-4e4f-a77e-80a6431d660a": {
-    "first_seen": "2026-11-17",
-    "hash": "f7bd8c112b98bc0d36377399ff9e093081d0c4f8c3ff99bfc2f1bd59e21fb481",
-    "last_updated": "2026-11-17",
-    "snapshot": {
-      "cost": "",
-      "date": "2026-12-13",
-      "name": "Grudniowy Challenge",
-      "shop": "MANGI U SMOCZEJ CIOTKI",
-      "status": "",
-      "street_address": "\u015aWI\u0118TOJA\u0143SKA 75/LOK.2, 81-389 GDYNIA, POLAND",
-      "time": "16:00:00",
-      "when": "2026-12-13 16:00:00"
     }
   },
   "711791e9-1fa3-4b85-97df-f1dbe1e1160f": {
