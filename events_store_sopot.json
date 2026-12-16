@@ -224,6 +224,21 @@
       "when": "2027-02-20 12:00:00"
     }
   },
+  "ac74b4cc-847c-4a69-bab9-ebbf473c47fb": {
+    "first_seen": "2026-12-16",
+    "hash": "5cd69073cf780463ca7aed3280775720f941f038a0e0fbe38c3561b852c95c03",
+    "last_updated": "2026-12-16",
+    "snapshot": {
+      "cost": "35pln = booster + prize pack",
+      "date": "2027-01-10",
+      "name": "League Challenge w ManaDrop",
+      "shop": "MANADROP.PL - SKLEP HOBBYSTYCZNY",
+      "status": "",
+      "street_address": "WA\u0141Y JAGIELLO\u0143SKIE 8/BOX 12, 80-887 GDA\u0143SK, POLAND",
+      "time": "12:00:00",
+      "when": "2027-01-10 12:00:00"
+    }
+  },
   "b10e17e1-55f9-425d-9137-a838c749bac4": {
     "first_seen": "2026-11-30",
     "hash": "6976ba5f8821a0836889099073b0ab61df03aec38f233b38cd3223f701655fbc",
