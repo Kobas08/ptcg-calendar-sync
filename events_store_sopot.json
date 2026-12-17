@@ -1,4 +1,34 @@
 {
+  "18441cd1-0ce6-4a90-9e33-ca6a4bbe67cc": {
+    "first_seen": "2026-12-17",
+    "hash": "b1dfc288e4e4ec7a3c38729699249ba58545c3482450b78d8ec2c5ddc6f9df91",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "30",
+      "date": "2026-12-18",
+      "name": "Grudniowy Challenge w \u015awiecie Kart",
+      "shop": "\u015aWIAT KART KOLEKCJONERSKICH",
+      "status": "",
+      "street_address": "POLITECHNICZNA 7/17, 80-288 GDA\u0143SK, POLAND",
+      "time": "17:00:00",
+      "when": "2026-12-18 17:00:00"
+    }
+  },
+  "18ef939c-93c5-41e0-b69b-97788a955460": {
+    "first_seen": "2026-12-17",
+    "hash": "1b37575e5f2b0ce25b0853e5f7cef53d9f7fd05f2d2ba4d771aa2e5b516709b4",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "",
+      "date": "2027-02-21",
+      "name": "Lutowy Challenge",
+      "shop": "MANGI U SMOCZEJ CIOTKI",
+      "status": "",
+      "street_address": "\u015aWI\u0118TOJA\u0143SKA 75/LOK.2, 81-389 GDYNIA, POLAND",
+      "time": "12:00:00",
+      "when": "2027-02-21 12:00:00"
+    }
+  },
   "1a7b104a-af6d-4d14-b31e-530a07409054": {
     "first_seen": "2026-11-17",
     "hash": "1176bc3da010e84722b095f884f80b8fc9f512c4e701b3b368d6012a7aa89448",
@@ -29,6 +59,51 @@
       "when": "2027-01-03 10:00:00"
     }
   },
+  "33d625fc-79a6-402c-925c-bd9275e5d68c": {
+    "first_seen": "2026-12-17",
+    "hash": "adef083f086c002e373346edbf081b26764b4a1fe62790fa414abae647eb0de2",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "10",
+      "date": "2026-12-17",
+      "name": "Pokemon Challange w Maginarium!",
+      "shop": "MAGINARIUM",
+      "status": "",
+      "street_address": "ABRAHAMA 50, 81-395 GDYNIA, POLAND",
+      "time": "17:30:00",
+      "when": "2026-12-17 17:30:00"
+    }
+  },
+  "41e60b1f-39fd-4b9a-9555-1a089dba85ba": {
+    "first_seen": "2026-12-17",
+    "hash": "3211b54201fb6b3f05dd258f16eb43885672e80588219ef9beec8f77ad154695",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "45,00 PLN",
+      "date": "2027-01-16",
+      "name": "SideQuest League Challenge January '27",
+      "shop": "SIDEQUEST",
+      "status": "",
+      "street_address": "13B PARTYZANT\u00d3W, GDA\u0143SK, POMORSKIE 80-254, PL",
+      "time": "12:00:00",
+      "when": "2027-01-16 12:00:00"
+    }
+  },
+  "44626532-b783-4e0c-ac18-78ad3b5c2148": {
+    "first_seen": "2026-12-17",
+    "hash": "22f0072a24acd71a111c9c1d43a8929812622b88da422cd4239673c573320168",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "45,00 PLN",
+      "date": "2026-12-19",
+      "name": "SideQuest League Challenge December '26",
+      "shop": "SIDEQUEST",
+      "status": "",
+      "street_address": "13B PARTYZANT\u00d3W, GDA\u0143SK, POMORSKIE 80-254, PL",
+      "time": "12:00:00",
+      "when": "2026-12-19 12:00:00"
+    }
+  },
   "4c3af667-ddfe-4c0d-ba59-72323bd4d2d3": {
     "first_seen": "2026-12-05",
     "hash": "41ccd1abc37fde6c73fd12d31ff8fa6c646f816f8743c334abedc018f8f0acea",
@@ -42,6 +117,36 @@
       "street_address": "13B PARTYZANT\u00d3W, GDA\u0143SK, POMORSKIE 80-254, PL",
       "time": "12:00:00",
       "when": "2027-01-09 12:00:00"
+    }
+  },
+  "4c6b98d1-131f-4f56-be42-5aca4b2c4ff9": {
+    "first_seen": "2026-12-17",
+    "hash": "3045c6497cbb14c6947f1cd78dbacc51474ebc13190615b9069b5cfc5218a844",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "35 z\u0142",
+      "date": "2027-01-07",
+      "name": "Krolm Pokemon League Challenge 7-1-2027",
+      "shop": "KROLM",
+      "status": "",
+      "street_address": "7 STARY RYNEK OLIWSKI, GDA\u0143SK, POMORSKIE 80-326, PL",
+      "time": "17:30:00",
+      "when": "2027-01-07 17:30:00"
+    }
+  },
+  "5895e1c7-139a-4f3f-8500-e99fe6f6cf0a": {
+    "first_seen": "2026-12-17",
+    "hash": "2c5643231cb8ba46c2e375a60b14edf4a9c1185eb7d8fc394ac93725dac418b3",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "",
+      "date": "2027-02-16",
+      "name": "Challenge w pika space (luty, sezon 2027)",
+      "shop": "PIKA SPACE",
+      "status": "",
+      "street_address": "KOLEJOWA 2/6, 80-297 BANINO, POLAND",
+      "time": "19:30:00",
+      "when": "2027-02-16 19:30:00"
     }
   },
   "711791e9-1fa3-4b85-97df-f1dbe1e1160f": {
@@ -59,6 +164,171 @@
       "when": "2027-01-23 10:30:00"
     }
   },
+  "7307c422-dbb3-45f9-98c7-afc554620dd5": {
+    "first_seen": "2026-12-17",
+    "hash": "7aad1d2eaab93a07de1afc9e2f446adf40252d8898896126c6fd24c25a6f9c0a",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "",
+      "date": "2026-12-19",
+      "name": "GRUDNIOWY LEAGUE CHALLENGE \u2013 GEM DROP - 19.12.2026",
+      "shop": "GEMDROP",
+      "status": "",
+      "street_address": "JAGIELLO\u0143SKA 13/LOK. U6, 80-371 GDA\u0143SK, POLAND",
+      "time": "12:00:00",
+      "when": "2026-12-19 12:00:00"
+    }
+  },
+  "7dcd2aea-d307-45e6-b4dc-6f906d5046c4": {
+    "first_seen": "2026-12-17",
+    "hash": "d91f089b1094b3432f102509ec2acdf6b71f1807a0232cefb9f0da60a0516703",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "40",
+      "date": "2027-01-20",
+      "name": "League Challenge w Boosterland 2Q1",
+      "shop": "BOOSTERLAND",
+      "status": "",
+      "street_address": "GDY\u0143SKA 1A/POK\u00d3J 3, 83-330 \u017bUKOWO, POLAND",
+      "time": "18:00:00",
+      "when": "2027-01-20 18:00:00"
+    }
+  },
+  "8704a560-a5f7-40bf-adc9-81100ca7eb67": {
+    "first_seen": "2026-12-17",
+    "hash": "251435861b6e1826633af27e5439945950750af5a08c961d7764a96e872c0a7d",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "40",
+      "date": "2027-02-17",
+      "name": "League Challenge w Boosterland 3Q1",
+      "shop": "BOOSTERLAND",
+      "status": "",
+      "street_address": "GDY\u0143SKA 1A/POK\u00d3J 3, 83-330 \u017bUKOWO, POLAND",
+      "time": "18:00:00",
+      "when": "2027-02-17 18:00:00"
+    }
+  },
+  "a81bc094-7a43-4729-8f52-cc17e236d132": {
+    "first_seen": "2026-12-17",
+    "hash": "e0347214be545fedd58d280edc3f9e76e04da16b16b613e9c85e9a5903ea6bc7",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "",
+      "date": "2027-02-20",
+      "name": "LUTOWY LEAGUE CHALLENGE \u2013 GEM DROP - 20.02.2027",
+      "shop": "GEMDROP",
+      "status": "",
+      "street_address": "JAGIELLO\u0143SKA 13/LOK. U6, 80-371 GDA\u0143SK, POLAND",
+      "time": "12:00:00",
+      "when": "2027-02-20 12:00:00"
+    }
+  },
+  "ac74b4cc-847c-4a69-bab9-ebbf473c47fb": {
+    "first_seen": "2026-12-17",
+    "hash": "5cd69073cf780463ca7aed3280775720f941f038a0e0fbe38c3561b852c95c03",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "35pln = booster + prize pack",
+      "date": "2027-01-10",
+      "name": "League Challenge w ManaDrop",
+      "shop": "MANADROP.PL - SKLEP HOBBYSTYCZNY",
+      "status": "",
+      "street_address": "WA\u0141Y JAGIELLO\u0143SKIE 8/BOX 12, 80-887 GDA\u0143SK, POLAND",
+      "time": "12:00:00",
+      "when": "2027-01-10 12:00:00"
+    }
+  },
+  "b10e17e1-55f9-425d-9137-a838c749bac4": {
+    "first_seen": "2026-12-17",
+    "hash": "6976ba5f8821a0836889099073b0ab61df03aec38f233b38cd3223f701655fbc",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "40",
+      "date": "2026-12-28",
+      "name": "Kel TCG Challenge",
+      "shop": "KINGUIN ESPORTS LOUNGE",
+      "status": "",
+      "street_address": "4 JANA KILI\u0143SKIEGO, GDA\u0143SK, POMORSKIE 80-266, PL",
+      "time": "17:30:00",
+      "when": "2026-12-28 17:30:00"
+    }
+  },
+  "b86f67e7-88b8-4baf-b7c1-043e944a0e46": {
+    "first_seen": "2026-12-17",
+    "hash": "13c37636de4ad3b736b137b47e035178cdc99bafcf1fb5a6745347777b1da614",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "",
+      "date": "2027-01-12",
+      "name": "Challenge w pika space (stycze\u0144, sezon 2027)",
+      "shop": "PIKA SPACE",
+      "status": "",
+      "street_address": "KOLEJOWA 2/6, 80-297 BANINO, POLAND",
+      "time": "17:30:00",
+      "when": "2027-01-12 17:30:00"
+    }
+  },
+  "b91e0989-9810-439e-8009-1b38cec45641": {
+    "first_seen": "2026-12-17",
+    "hash": "d560dca99d1c84c62e19776705131bfad9bb17a44f372ceef116a1e3e2fe68da",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "30 z\u0142",
+      "date": "2027-01-30",
+      "name": "Hej MIstrzu! TCG League Challenge January 30.01.2027",
+      "shop": "HEJ MISTRZU",
+      "status": "",
+      "street_address": "JANA III SOBIESKIEGO 93, 84-230 RUMIA, POLAND",
+      "time": "11:00:00",
+      "when": "2027-01-30 11:00:00"
+    }
+  },
+  "ba87937f-f6da-4f17-88c7-5bc9a06d2e3c": {
+    "first_seen": "2026-12-17",
+    "hash": "b14ab90d481ed618da852583ce1e35e800855b50d46acd6af8d5fab09187c563",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "",
+      "date": "2027-01-23",
+      "name": "STYCZNIOWY LEAGUE CHALLENGE \u2013 GEM DROP - 23.01.2026",
+      "shop": "GEMDROP",
+      "status": "",
+      "street_address": "JAGIELLO\u0143SKA 13/LOK. U6, 80-371 GDA\u0143SK, POLAND",
+      "time": "12:00:00",
+      "when": "2027-01-23 12:00:00"
+    }
+  },
+  "bddb2c84-a9d3-438a-989c-b330a3ae79b2": {
+    "first_seen": "2026-12-17",
+    "hash": "33e911e3bb2175278e7638bff08b20895db7539b80b5f1de975ed5e0a423c850",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "35",
+      "date": "2026-12-20",
+      "name": "League Challenge w ManaDrop",
+      "shop": "MANADROP.PL - SKLEP HOBBYSTYCZNY",
+      "status": "",
+      "street_address": "WA\u0141Y JAGIELLO\u0143SKIE 8/BOX 12, 80-887 GDA\u0143SK, POLAND",
+      "time": "12:00:00",
+      "when": "2026-12-20 12:00:00"
+    }
+  },
+  "c6c32392-d389-4a46-a9e2-6c1a9fe2dc9f": {
+    "first_seen": "2026-12-17",
+    "hash": "c66a60aaf9f9370dc9f262aa81d291451c9b546f39f08193cf771dd47115ff2c",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "",
+      "date": "2027-01-17",
+      "name": "Styczniowy Challenge",
+      "shop": "MANGI U SMOCZEJ CIOTKI",
+      "status": "",
+      "street_address": "\u015aWI\u0118TOJA\u0143SKA 75/LOK.2, 81-389 GDYNIA, POLAND",
+      "time": "12:00:00",
+      "when": "2027-01-17 12:00:00"
+    }
+  },
   "e900ee91-7d3c-47f3-bb5a-194f870da5ca": {
     "first_seen": "2026-11-17",
     "hash": "b6eea622964bb805a664ef306e12cc3293797470f2d2ac9c1eec2b7757c86f41",
@@ -72,6 +342,36 @@
       "street_address": "KOLEJOWA 2/6, 80-297 BANINO, POLAND",
       "time": "10:00:00",
       "when": "2027-01-16 10:00:00"
+    }
+  },
+  "f710e844-1d16-4131-bf68-91e7c09c7867": {
+    "first_seen": "2026-12-17",
+    "hash": "cdb79dc7ed64c5829b711e6adb0310a99e321995cced933126132beff1c5346c",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "Free",
+      "date": "2027-01-06",
+      "name": "Styczniowy Challenge w Basta Center Shop  6.01.2027",
+      "shop": "BASTA CENTER SHOP",
+      "status": "",
+      "street_address": "PA\u0143SKA 7/8, 80-840 GDA\u0143SK, POLAND",
+      "time": "11:30:00",
+      "when": "2027-01-06 11:30:00"
+    }
+  },
+  "ffb8f886-98de-4087-9a66-35c6d204c66c": {
+    "first_seen": "2026-12-17",
+    "hash": "99857af5bbf145e032cea471bba694049baef2ecd4ff746ed59cc42deeda651a",
+    "last_updated": "2026-12-17",
+    "snapshot": {
+      "cost": "35 z\u0142",
+      "date": "2027-02-04",
+      "name": "Krolm Pokemon League Challenge 4-2-2027",
+      "shop": "KROLM",
+      "status": "",
+      "street_address": "7 STARY RYNEK OLIWSKI, GDA\u0143SK, POMORSKIE 80-326, PL",
+      "time": "17:30:00",
+      "when": "2027-02-04 17:30:00"
     }
   }
 }
