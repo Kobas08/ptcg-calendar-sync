@@ -59,21 +59,6 @@
       "when": "2027-01-03 10:00:00"
     }
   },
-  "33d625fc-79a6-402c-925c-bd9275e5d68c": {
-    "first_seen": "2026-12-17",
-    "hash": "adef083f086c002e373346edbf081b26764b4a1fe62790fa414abae647eb0de2",
-    "last_updated": "2026-12-17",
-    "snapshot": {
-      "cost": "10",
-      "date": "2026-12-17",
-      "name": "Pokemon Challange w Maginarium!",
-      "shop": "MAGINARIUM",
-      "status": "",
-      "street_address": "ABRAHAMA 50, 81-395 GDYNIA, POLAND",
-      "time": "17:30:00",
-      "when": "2026-12-17 17:30:00"
-    }
-  },
   "41e60b1f-39fd-4b9a-9555-1a089dba85ba": {
     "first_seen": "2026-12-17",
     "hash": "3211b54201fb6b3f05dd258f16eb43885672e80588219ef9beec8f77ad154695",
