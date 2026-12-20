@@ -59,21 +59,6 @@
       "when": "2027-01-16 12:00:00"
     }
   },
-  "44626532-b783-4e0c-ac18-78ad3b5c2148": {
-    "first_seen": "2026-12-17",
-    "hash": "22f0072a24acd71a111c9c1d43a8929812622b88da422cd4239673c573320168",
-    "last_updated": "2026-12-17",
-    "snapshot": {
-      "cost": "45,00 PLN",
-      "date": "2026-12-19",
-      "name": "SideQuest League Challenge December '26",
-      "shop": "SIDEQUEST",
-      "status": "",
-      "street_address": "13B PARTYZANT\u00d3W, GDA\u0143SK, POMORSKIE 80-254, PL",
-      "time": "12:00:00",
-      "when": "2026-12-19 12:00:00"
-    }
-  },
   "4c3af667-ddfe-4c0d-ba59-72323bd4d2d3": {
     "first_seen": "2026-12-05",
     "hash": "41ccd1abc37fde6c73fd12d31ff8fa6c646f816f8743c334abedc018f8f0acea",
@@ -132,21 +117,6 @@
       "street_address": "7 STARY RYNEK OLIWSKI, GDA\u0143SK, POMORSKIE 80-326, PL",
       "time": "10:30:00",
       "when": "2027-01-23 10:30:00"
-    }
-  },
-  "7307c422-dbb3-45f9-98c7-afc554620dd5": {
-    "first_seen": "2026-12-17",
-    "hash": "7aad1d2eaab93a07de1afc9e2f446adf40252d8898896126c6fd24c25a6f9c0a",
-    "last_updated": "2026-12-17",
-    "snapshot": {
-      "cost": "",
-      "date": "2026-12-19",
-      "name": "GRUDNIOWY LEAGUE CHALLENGE \u2013 GEM DROP - 19.12.2026",
-      "shop": "GEMDROP",
-      "status": "",
-      "street_address": "JAGIELLO\u0143SKA 13/LOK. U6, 80-371 GDA\u0143SK, POLAND",
-      "time": "12:00:00",
-      "when": "2026-12-19 12:00:00"
     }
   },
   "7dcd2aea-d307-45e6-b4dc-6f906d5046c4": {
