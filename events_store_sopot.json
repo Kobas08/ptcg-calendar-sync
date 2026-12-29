@@ -29,6 +29,21 @@
       "when": "2027-01-24 12:00:00"
     }
   },
+  "25fc407f-e876-4c1d-bc51-be1897498dba": {
+    "first_seen": "2026-12-29",
+    "hash": "d12662d4e13971b0a6660458d709a0ae67c02a9853ccea6f84d987f1d515fc69",
+    "last_updated": "2026-12-29",
+    "snapshot": {
+      "cost": "125 z\u0142",
+      "date": "2027-01-28",
+      "name": "Krolm Pokemon Flowing Fists prerelease",
+      "shop": "KROLM",
+      "status": "",
+      "street_address": "7 STARY RYNEK OLIWSKI, GDA\u0143SK, POMORSKIE 80-326, PL",
+      "time": "17:30:00",
+      "when": "2027-01-28 17:30:00"
+    }
+  },
   "27246964-4e86-4be9-9167-c8e02451cf1b": {
     "first_seen": "2026-12-15",
     "hash": "7f1971c041e25c31fbb9389e2aa26f3736d81859f460ad891f1b97cb0575a4a7",
@@ -42,6 +57,21 @@
       "street_address": "4 JANA KILI\u0143SKIEGO, GDA\u0143SK, POMORSKIE 80-266, PL",
       "time": "10:00:00",
       "when": "2027-01-31 10:00:00"
+    }
+  },
+  "3b67ff07-b1ea-4892-9288-9bd6da85de4e": {
+    "first_seen": "2026-12-29",
+    "hash": "0e00d3982ded4a2c18450eb2d095735471881f58d0c49143522c5fc8ca419c2d",
+    "last_updated": "2026-12-29",
+    "snapshot": {
+      "cost": "130",
+      "date": "2027-01-23",
+      "name": "Flowing Fists Prerelease 23.01.2027 Basta Center Shop",
+      "shop": "BASTA CENTER SHOP",
+      "status": "",
+      "street_address": "PA\u0143SKA 7/8, 80-840 GDA\u0143SK, POLAND",
+      "time": "12:30:00",
+      "when": "2027-01-23 12:30:00"
     }
   },
   "41e60b1f-39fd-4b9a-9555-1a089dba85ba": {
@@ -104,6 +134,21 @@
       "when": "2027-02-16 19:30:00"
     }
   },
+  "694c6228-6e10-4ca0-a43c-993bdf08c8e8": {
+    "first_seen": "2026-12-29",
+    "hash": "f3e8ad274fe223bad36521d949b3f353b57a7b2f9e11311ac270aa7ceac4f637",
+    "last_updated": "2026-12-29",
+    "snapshot": {
+      "cost": "20",
+      "date": "2027-02-18",
+      "name": "Pokemon Challange w Maginarium!",
+      "shop": "MAGINARIUM",
+      "status": "",
+      "street_address": "ABRAHAMA 50, 81-395 GDYNIA, POLAND",
+      "time": "17:30:00",
+      "when": "2027-02-18 17:30:00"
+    }
+  },
   "711791e9-1fa3-4b85-97df-f1dbe1e1160f": {
     "first_seen": "2026-12-02",
     "hash": "36181126345abb4f43c3b154fc4f0216f8310cb43f84d9d86a7ac590ed5c2897",
@@ -117,6 +162,21 @@
       "street_address": "7 STARY RYNEK OLIWSKI, GDA\u0143SK, POMORSKIE 80-326, PL",
       "time": "10:30:00",
       "when": "2027-01-23 10:30:00"
+    }
+  },
+  "79f7b37d-b601-45bb-8c22-6dbe8847ae35": {
+    "first_seen": "2026-12-29",
+    "hash": "191689ed17b199d6e4a0d7b02bafbb6e11d094046d600c79f023b514b1729fcb",
+    "last_updated": "2026-12-29",
+    "snapshot": {
+      "cost": "130",
+      "date": "2027-01-23",
+      "name": "Nocny Flowing Fists Prerelease",
+      "shop": "BASTA CENTER SHOP",
+      "status": "",
+      "street_address": "PA\u0143SKA 7/8, 80-840 GDA\u0143SK, POLAND",
+      "time": "00:00:00",
+      "when": "2027-01-23 00:00:00"
     }
   },
   "7dcd2aea-d307-45e6-b4dc-6f906d5046c4": {
@@ -149,6 +209,36 @@
       "when": "2027-02-17 18:00:00"
     }
   },
+  "8fb46e38-1344-47ee-8402-db83dbb1c45e": {
+    "first_seen": "2026-12-29",
+    "hash": "6df6074814252b1d0b6ccc3721a6043fa0fbaf1009be515da23783ca86cc59f9",
+    "last_updated": "2026-12-29",
+    "snapshot": {
+      "cost": "30",
+      "date": "2027-02-20",
+      "name": "Cup w Maginarium!",
+      "shop": "MAGINARIUM",
+      "status": "",
+      "street_address": "ABRAHAMA 50, 81-395 GDYNIA, POLAND",
+      "time": "11:00:00",
+      "when": "2027-02-20 11:00:00"
+    }
+  },
+  "a30cfd7f-6840-4b5f-85e6-3bceed980a81": {
+    "first_seen": "2026-12-29",
+    "hash": "0bffed6f21596b419b33b3dcb8836e3f4888e17093e0642c3a57fb564e95afb6",
+    "last_updated": "2026-12-29",
+    "snapshot": {
+      "cost": "129",
+      "date": "2027-01-24",
+      "name": "Prerelease Flowing Fists w Maginarium!",
+      "shop": "MAGINARIUM",
+      "status": "",
+      "street_address": "ABRAHAMA 50, 81-395 GDYNIA, POLAND",
+      "time": "11:00:00",
+      "when": "2027-01-24 11:00:00"
+    }
+  },
   "a81bc094-7a43-4729-8f52-cc17e236d132": {
     "first_seen": "2026-12-17",
     "hash": "e0347214be545fedd58d280edc3f9e76e04da16b16b613e9c85e9a5903ea6bc7",
@@ -179,19 +269,34 @@
       "when": "2027-01-10 12:00:00"
     }
   },
-  "b10e17e1-55f9-425d-9137-a838c749bac4": {
-    "first_seen": "2026-12-17",
-    "hash": "6976ba5f8821a0836889099073b0ab61df03aec38f233b38cd3223f701655fbc",
-    "last_updated": "2026-12-17",
+  "b35eda3f-28a0-4e64-9ca4-4102c78cf9a3": {
+    "first_seen": "2026-12-29",
+    "hash": "2cbc965d0a2dcc0c7f3455d8e012dc90036e38c155bb1170d4b7470df4eb0988",
+    "last_updated": "2026-12-29",
     "snapshot": {
-      "cost": "40",
-      "date": "2026-12-28",
-      "name": "Kel TCG Challenge",
-      "shop": "KINGUIN ESPORTS LOUNGE",
+      "cost": "25",
+      "date": "2027-01-21",
+      "name": "Pokemon Challange w Maginarium!",
+      "shop": "MAGINARIUM",
       "status": "",
-      "street_address": "4 JANA KILI\u0143SKIEGO, GDA\u0143SK, POMORSKIE 80-266, PL",
+      "street_address": "ABRAHAMA 50, 81-395 GDYNIA, POLAND",
       "time": "17:30:00",
-      "when": "2026-12-28 17:30:00"
+      "when": "2027-01-21 17:30:00"
+    }
+  },
+  "b427936d-4d64-4ab6-935d-2fb55e140e1b": {
+    "first_seen": "2026-12-29",
+    "hash": "4f770edc95626df6a6aa87040556808d6c3b04d87e0ec52aeca0c95c8b2cc5ee",
+    "last_updated": "2026-12-29",
+    "snapshot": {
+      "cost": "25",
+      "date": "2027-01-15",
+      "name": "League Challenge - Styczen - CardzHouse",
+      "shop": "CARDZHOUSE",
+      "status": "",
+      "street_address": "10 LUTEGO 30, 81-364 GDYNIA, POLAND",
+      "time": "18:00:00",
+      "when": "2027-01-15 18:00:00"
     }
   },
   "b86f67e7-88b8-4baf-b7c1-043e944a0e46": {
@@ -254,6 +359,36 @@
       "when": "2027-01-17 12:00:00"
     }
   },
+  "d44eebd7-177b-492b-8c65-afb2ebea46c3": {
+    "first_seen": "2026-12-29",
+    "hash": "57f0db583626ed5442f3a6a34d837dc97b865cf39e7934a8c1f30e80d937d049",
+    "last_updated": "2026-12-29",
+    "snapshot": {
+      "cost": "130",
+      "date": "2027-01-24",
+      "name": "Flowing Fists Prerelease 24.01.2027",
+      "shop": "BASTA CENTER SHOP",
+      "status": "",
+      "street_address": "PA\u0143SKA 7/8, 80-840 GDA\u0143SK, POLAND",
+      "time": "12:29:00",
+      "when": "2027-01-24 12:29:00"
+    }
+  },
+  "d98f1dab-47b3-424a-8f3b-8b302699e15b": {
+    "first_seen": "2026-12-29",
+    "hash": "35cba6a3442fde359aeffc92be69fecc6b98a97c54b570d678c38c68db8fa02d",
+    "last_updated": "2026-12-29",
+    "snapshot": {
+      "cost": "25",
+      "date": "2026-12-30",
+      "name": "Kuznia Challenge",
+      "shop": "KUZNIA KART",
+      "status": "",
+      "street_address": "ANTONIEGO LENDZIONA 15, 80-264 GDA\u0143SK, POLAND",
+      "time": "17:30:00",
+      "when": "2026-12-30 17:30:00"
+    }
+  },
   "e900ee91-7d3c-47f3-bb5a-194f870da5ca": {
     "first_seen": "2026-11-17",
     "hash": "b6eea622964bb805a664ef306e12cc3293797470f2d2ac9c1eec2b7757c86f41",
@@ -282,6 +417,21 @@
       "street_address": "PA\u0143SKA 7/8, 80-840 GDA\u0143SK, POLAND",
       "time": "11:30:00",
       "when": "2027-01-06 11:30:00"
+    }
+  },
+  "f8d10ff0-9636-4b87-ae2c-9dae1255c9fc": {
+    "first_seen": "2026-12-29",
+    "hash": "1e203df31ae7a863ba02c5c0bd5ad4bd538b2ed18bd6f4a9329e46fae53cbbf4",
+    "last_updated": "2026-12-29",
+    "snapshot": {
+      "cost": "129",
+      "date": "2027-01-28",
+      "name": "Prerelease Flowing Fists w Maginarium!",
+      "shop": "MAGINARIUM",
+      "status": "",
+      "street_address": "ABRAHAMA 50, 81-395 GDYNIA, POLAND",
+      "time": "17:30:00",
+      "when": "2027-01-28 17:30:00"
     }
   },
   "ffb8f886-98de-4087-9a66-35c6d204c66c": {
