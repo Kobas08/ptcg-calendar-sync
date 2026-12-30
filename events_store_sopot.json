@@ -149,6 +149,36 @@
       "when": "2027-02-18 17:30:00"
     }
   },
+  "69b5b561-cb3a-450e-8a2e-251900626b7e": {
+    "first_seen": "2026-12-30",
+    "hash": "34020489b2f86d2699e5f86f92e89652d3fbee0219eda3334125b044ecc98bdf",
+    "last_updated": "2026-12-30",
+    "snapshot": {
+      "cost": "45",
+      "date": "2027-02-06",
+      "name": "TCG League Cup - CardzHouse",
+      "shop": "CARDZHOUSE",
+      "status": "",
+      "street_address": "10 LUTEGO 30, 81-364 GDYNIA, POLAND",
+      "time": "12:00:00",
+      "when": "2027-02-06 12:00:00"
+    }
+  },
+  "702c8373-4c01-422f-acd2-7a48e0ba988c": {
+    "first_seen": "2026-12-30",
+    "hash": "473098d88dda7e360bcb5ec1905a8548288dcda5071d7b15a3c70d778c4b0215",
+    "last_updated": "2026-12-30",
+    "snapshot": {
+      "cost": "125",
+      "date": "2027-01-30",
+      "name": "Flowing Fists Prerelease - CardzHouse",
+      "shop": "CARDZHOUSE",
+      "status": "",
+      "street_address": "10 LUTEGO 30, 81-364 GDYNIA, POLAND",
+      "time": "12:00:00",
+      "when": "2027-01-30 12:00:00"
+    }
+  },
   "711791e9-1fa3-4b85-97df-f1dbe1e1160f": {
     "first_seen": "2026-12-02",
     "hash": "36181126345abb4f43c3b154fc4f0216f8310cb43f84d9d86a7ac590ed5c2897",
@@ -237,6 +267,21 @@
       "street_address": "ABRAHAMA 50, 81-395 GDYNIA, POLAND",
       "time": "11:00:00",
       "when": "2027-01-24 11:00:00"
+    }
+  },
+  "a73f3161-4d47-4384-abb5-949448d85bac": {
+    "first_seen": "2026-12-30",
+    "hash": "f1834289fc1b6e93cab53d20f15c3b912ecb6bd919d9f692c972fe7642eded55",
+    "last_updated": "2026-12-30",
+    "snapshot": {
+      "cost": "125",
+      "date": "2027-01-24",
+      "name": "Flowing Fists Prerelease - CardzHouse",
+      "shop": "CARDZHOUSE",
+      "status": "",
+      "street_address": "10 LUTEGO 30, 81-364 GDYNIA, POLAND",
+      "time": "14:00:00",
+      "when": "2027-01-24 14:00:00"
     }
   },
   "a81bc094-7a43-4729-8f52-cc17e236d132": {
