@@ -29,6 +29,21 @@
       "when": "2027-01-24 12:00:00"
     }
   },
+  "1a8dcade-194d-46b0-9cf2-06721379d847": {
+    "first_seen": "2026-12-31",
+    "hash": "b5e910e005a333c340291605cb17922830de1254daabe32849654e1e92ac24e3",
+    "last_updated": "2026-12-31",
+    "snapshot": {
+      "cost": "120",
+      "date": "2027-01-27",
+      "name": "Kuznia PRE",
+      "shop": "KUZNIA KART",
+      "status": "",
+      "street_address": "ANTONIEGO LENDZIONA 15, 80-264 GDA\u0143SK, POLAND",
+      "time": "17:30:00",
+      "when": "2027-01-27 17:30:00"
+    }
+  },
   "25fc407f-e876-4c1d-bc51-be1897498dba": {
     "first_seen": "2026-12-29",
     "hash": "d12662d4e13971b0a6660458d709a0ae67c02a9853ccea6f84d987f1d515fc69",
@@ -417,21 +432,6 @@
       "street_address": "PA\u0143SKA 7/8, 80-840 GDA\u0143SK, POLAND",
       "time": "12:29:00",
       "when": "2027-01-24 12:29:00"
-    }
-  },
-  "d98f1dab-47b3-424a-8f3b-8b302699e15b": {
-    "first_seen": "2026-12-29",
-    "hash": "35cba6a3442fde359aeffc92be69fecc6b98a97c54b570d678c38c68db8fa02d",
-    "last_updated": "2026-12-29",
-    "snapshot": {
-      "cost": "25",
-      "date": "2026-12-30",
-      "name": "Kuznia Challenge",
-      "shop": "KUZNIA KART",
-      "status": "",
-      "street_address": "ANTONIEGO LENDZIONA 15, 80-264 GDA\u0143SK, POLAND",
-      "time": "17:30:00",
-      "when": "2026-12-30 17:30:00"
     }
   },
   "e900ee91-7d3c-47f3-bb5a-194f870da5ca": {
