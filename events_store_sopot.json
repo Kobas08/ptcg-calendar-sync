@@ -329,6 +329,21 @@
       "when": "2027-01-10 12:00:00"
     }
   },
+  "b1968363-eb38-4051-90a4-f6c6ddc308cf": {
+    "first_seen": "2027-01-02",
+    "hash": "1e77ecfd29af04b047f416bba8776d4825a11f9a6a951cbe0646011a90222621",
+    "last_updated": "2027-01-02",
+    "snapshot": {
+      "cost": "40",
+      "date": "2027-01-09",
+      "name": "League Cup w Boosterland 1",
+      "shop": "BOOSTERLAND",
+      "status": "",
+      "street_address": "GDY\u0143SKA 1A/POK\u00d3J 3, 83-330 \u017bUKOWO, POLAND",
+      "time": "10:00:00",
+      "when": "2027-01-09 10:00:00"
+    }
+  },
   "b35eda3f-28a0-4e64-9ca4-4102c78cf9a3": {
     "first_seen": "2026-12-29",
     "hash": "2cbc965d0a2dcc0c7f3455d8e012dc90036e38c155bb1170d4b7470df4eb0988",
